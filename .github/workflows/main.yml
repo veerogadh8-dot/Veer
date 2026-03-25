@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Tester</title>
+</head>
+<body>
+
+<h2>Payment Simulator</h2>
+
+<form method="POST">
+    <input type="text" name="card" placeholder="Card Number" required><br><br>
+    <input type="number" name="amount" placeholder="Amount (₹)" required><br><br>
+    <button type="submit">Check</button>
+</form>
+
+{% if result %}
+    <h3>Results:</h3>
+    <p>Luhn Valid: {{ result.valid }}</p>
+    <p>Status: {{ result.status }}</p>
+    <p>BIN: {{ result.bin }}</p>
+{% endif %}
+
+</body>
+</html>
